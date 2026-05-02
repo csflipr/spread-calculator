@@ -1,0 +1,33 @@
+{
+  "name": "cs2-spread",
+  "version": "1.0.0",
+  "description": "Fee-aware cross-marketplace arbitrage math for CS2 skins. Compares Skinport, CSFloat, Steam Market, DMarket and Buff163 listings, applies seller and buyer fees plus a configurable safety margin, and returns the most profitable buy/sell route.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "files": ["index.js", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "keywords": [
+    "cs2",
+    "csgo",
+    "counter-strike",
+    "skins",
+    "arbitrage",
+    "skinport",
+    "csfloat",
+    "steam-market",
+    "trading"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/csflipr/spread-calculator.git"
+  },
+  "homepage": "https://github.com/csflipr/spread-calculator#readme",
+  "bugs": "https://github.com/csflipr/spread-calculator/issues",
+  "engines": {
+    "node": ">=18"
+  }
+}
