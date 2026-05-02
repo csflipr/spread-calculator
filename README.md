@@ -32,7 +32,7 @@ console.log(opp);
 // }
 ```
 
-`findArbitrage(marketHashName, prices, options?)` walks every (buy, sell) pair across the supplied marketplaces, applies seller and buyer fees plus a configurable safety margin, and returns the **most profitable** route — or `null` if no pair clears the thresholds.
+`findArbitrage(marketHashName, prices, options?)` walks every (buy, sell) pair across the supplied marketplaces, applies seller and buyer fees plus a configurable safety margin, and returns the **most profitable** route - or `null` if no pair clears the thresholds.
 
 ## Fee model (April 2026)
 
@@ -66,7 +66,7 @@ profit         = sell_proceeds - buy_total
 A pair must clear **all** of:
 - `profit_usd ≥ minProfitUsd` (default `3.0`)
 - `profit_pct ≥ minProfitPct` (default `5.0`)
-- `profit_pct ≤ maxProfitPct` (default `80.0` — caps stale-listing artifacts)
+- `profit_pct ≤ maxProfitPct` (default `80.0` - caps stale-listing artifacts)
 
 ## Options
 
@@ -80,7 +80,7 @@ A pair must clear **all** of:
 
 ## Why it exists
 
-Hand-rolling fee math across five marketplaces — each with seller and buyer fees, regional surcharges, and outlier listings — is tedious and error-prone. This module is the math piece extracted from a working scanner.
+Hand-rolling fee math across five marketplaces - each with seller and buyer fees, regional surcharges, and outlier listings - is tedious and error-prone. This module is the math piece extracted from a working scanner.
 
 It does **not** scrape any marketplace, fetch any prices, or know anything about HTTP. You feed it numbers, it gives you the best route.
 
